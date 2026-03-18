@@ -1,0 +1,7 @@
+text,intent
+前往卧室,navigate
+走到大门口,navigate
+把那个盒子端过来,manipulate
+帮我抓一下螺丝刀,manipulate
+紧急停止,stop
+待机,stop

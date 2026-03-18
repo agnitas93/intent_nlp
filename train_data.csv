@@ -1,0 +1,13 @@
+text,intent
+去厨房,navigate
+移动到客厅,navigate
+往前走两米,navigate
+帮我过去看一下,navigate
+把桌子上的苹果拿给我,manipulate
+抓取那个红色的杯子,manipulate
+拿起扳手,manipulate
+帮我捡一下地上的垃圾,manipulate
+停止运动,stop
+立刻停下来,stop
+原地待命,stop
+不要动了,stop
